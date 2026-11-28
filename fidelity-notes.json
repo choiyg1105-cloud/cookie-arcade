@@ -1,0 +1,218 @@
+{
+  "checked": "2026-10-30",
+  "scope": "Publicly documented core interactions, not an exact port of proprietary game clients, maps, animation, card database or balance.",
+  "grouping": [
+    {
+      "cabinet": "running",
+      "titles": [
+        "쿠키런",
+        "쿠키런: 오븐브레이크"
+      ],
+      "reason": "Shared auto-running, jump/slide and collection controls; one shared trial, two original links."
+    },
+    {
+      "cabinet": "puzzle",
+      "titles": [
+        "쿠키런: 마녀의 성",
+        "쿠키런: 퍼즐 월드"
+      ],
+      "reason": "One cabinet with two distinct modes. Tap-to-blast and adjacent-swap match-three are not collapsed into one ruleset."
+    },
+    {
+      "cabinet": "kingdom",
+      "titles": [
+        "쿠키런: 킹덤"
+      ]
+    },
+    {
+      "cabinet": "co-op action",
+      "titles": [
+        "쿠키런: 모험의 탑"
+      ]
+    },
+    {
+      "cabinet": "competitive action",
+      "titles": [
+        "쿠키런: 오븐스매시"
+      ],
+      "reason": "Different cooperative and competitive objectives remain separate."
+    },
+    {
+      "cabinet": "idle battle",
+      "titles": [
+        "쿠키런 키우기 - 쿠키런: 크럼블"
+      ]
+    },
+    {
+      "cabinet": "card battle",
+      "titles": [
+        "쿠키런: 브레이버스 카드 게임"
+      ]
+    },
+    {
+      "cabinet": "first-person interaction",
+      "titles": [
+        "쿠키런: 더 다키스트 나이트"
+      ]
+    }
+  ],
+  "verifiedMechanics": [
+    {
+      "source": "https://game.devsisters.com/ko/cookierun/",
+      "core": "Jump and slide to evade obstacles and collect jellies.",
+      "implementation": "Shared running input; scrolling course; collection; collision and energy. No automatically filled fever, bonus magnet or score multiplier."
+    },
+    {
+      "source": "https://game.devsisters.com/ko/witchscastle/",
+      "core": "Tap-to-blast puzzle.",
+      "implementation": "Connected same-color groups of at least two; removal and gravity. Unverified 5/7/9 special-creation thresholds and automatic cookie charge are omitted."
+    },
+    {
+      "source": "https://game.devsisters.com/ko/cookierunpuzzle/",
+      "core": "3-jelly matching and cookie/puzzle gameplay.",
+      "implementation": "Adjacent swap; horizontal/vertical runs; invalid swaps revert; gravity and subsequent matches. No fabricated time-based booster."
+    },
+    {
+      "source": "https://www.cookierun-kingdom.com/ko/",
+      "core": "Building and decorating a kingdom.",
+      "implementation": "Video-referenced canal and snow plaza, multi-cell trial footprints, drag or tap position preview, overlap/water/boundary rejection, two-facing rotation, explicit confirm/cancel, moving existing items, storage and stock conservation. No production, construction wait or official economy."
+    },
+    {
+      "source": "https://game.devsisters.com/ko/cookieruntoa/",
+      "core": "3D cooperative multiplayer action.",
+      "implementation": "User-video raid composition redraw: dark circular arena, chained metal boss silhouette, red telegraphs, six-member trial party (player and 5 AI), virtual movement stick, hold basic attack, skill and directional dodge. Hit ranges and sample telegraph/immune timings are implemented; no auto-lunge, combo multiplier, loot or official boss/skill-data claim."
+    },
+    {
+      "source": "https://game.devsisters.com/ko/ovensmash/",
+      "core": "The official page lists separate team capture and last-survivor modes. The user video visibly shows orange ground, bushes, stone/pink obstacles, P items and aiming combat; no capture point is confirmed in that reference.",
+      "implementation": "Replaced the former capture sample with movement/aim/release-to-fire against 3 AI opponents. Map and silhouettes redrawn from the video. Solid movement and shot collision, breakable crates, pickup count, 3-shot training ammo and reload. No occupancy points, unverified P damage multiplier or spell-card effects."
+    },
+    {
+      "source": "https://cookieruncrumble.com/ko",
+      "core": "Idle combat, main-stage parties of up to 12 cookies and equipment growth are documented in official materials. Official plate enhancement discloses several outcomes rather than an always-success ATK purchase.",
+      "implementation": "Two user-video scene redraws (forest 37-20 reference and ruins 43-30 reference), 12-slot automatic battle, sample equipment compare/equip/revert for sword/bow/staff, and preset change restarting battle while preserving equipment and the 15-second timer. Removed guaranteed gold-to-ATK upgrade. Plate button provides official outcome information only; no probability or currency simulation."
+    },
+    {
+      "source": "https://cookierunbraverse.com/img/teaser2/COOKIERUN_BRAVERSE_PLAY_RULES_ko.pdf",
+      "core": "At most one support card per turn; rest supports for cost and the attacking cookie; HP damage; knockout to break; level sum 10; active/draw/main/end flow.",
+      "implementation": "Second player's first turn allows an attack; one support placement; rest cost/cookie checks; attacks do not end the turn; manual end; reactivate and draw two; independent cookie HP and break. Training values; color costs, FLIP, traps, stages and refresh excluded."
+    },
+    {
+      "source": "https://www.meta.com/ko-kr/experiences/cookierun-the-darkest-night-chapter1/5240965299324322/",
+      "core": "A small cookie's first-person VR adventure involving exploration, battle and interactions.",
+      "implementation": "Ordinary-screen perspective, movement, aimed attack and a clickable device. No claim that the sample room, device or enemy is an exact official room/puzzle. Removed invented two-kill/two-key escape gate."
+    }
+  ],
+  "removedGlobalAdditions": [
+    "automatic fever or bonus time",
+    "score multipliers",
+    "cross-game S/A/B/C ranks",
+    "fabricated mission-clear bonuses",
+    "custom resident requests",
+    "automatic combat lunge/finisher",
+    "time-gated extra card attack item",
+    "invented forced escape progression"
+  ],
+  "retainedWrapper": "15-second external marketing trial, optional untimed controls practice, post-trial original-game reveal and official links. No real account, reward or multiplayer integration.",
+  "runningVisualReference": {
+    "source": "Three user-supplied CookieRun OvenBreak screenshots, 2026-10-30",
+    "selected": "Green forest and flowered grass platforms in the second screenshot",
+    "character": "GingerBrave / 용감한 쿠키, existing official character artwork",
+    "implemented": [
+      "Layered scrolling hills and white flowers",
+      "Grass platforms at multiple heights, gaps and flower borders",
+      "Hanging honeycomb hives and plant obstacles",
+      "Blue jelly arcs and collectible coins",
+      "Heart-shaped energy gauge and large working Jump/Slide controls",
+      "Double jump, hold slide, pause/resume, fall recovery"
+    ],
+    "limits": "Hand-drawn scene and trial course. Official stage coordinates, run/slide sprite sheets and original physics were not available; honey/cave and temple screens are references, not separate playable maps."
+  },
+  "witchVisualReference": {
+    "source": "https://www.youtube.com/shorts/1atGotEK9ww",
+    "scene": "CookieRun Witchs Castle Level 205, user-provided video",
+    "implemented": [
+      "Portrait purple stage with curtains and lower cookie portrait",
+      "9 columns by 8 rows, four colored block styles",
+      "Cake columns and central pumpkin obstacles",
+      "Moves and Goal header",
+      "Tap connected same-color blocks of at least two",
+      "Adjacent obstacle damage and visible cake layers",
+      "Pop then falling and refill, fixed obstacles split gravity segments"
+    ],
+    "trialValues": [
+      "30 initial moves",
+      "28 cakes, 8 pumpkins in reconstructed board",
+      "Cake 2 hits, pumpkin 1 hit"
+    ],
+    "limits": "Hand-drawn adaptation of a video, not exact stage data. Cookie portrait is a redraw without claiming character identity. Booster effects, special-block thresholds and cookie skills are omitted rather than inferred."
+  },
+  "kingdomVisualReference": {
+    "source": "https://www.youtube.com/shorts/ppSg_fLTkJ0",
+    "scene": "Opening water-canal and stone plaza with snowy trees, fountains and a radial placement menu",
+    "implemented": [
+      "Isometric stone courts, blue canals, white icy trees and fountain silhouettes",
+      "Palace and pavilion landmarks and small cookie figures",
+      "House, fountain, pine, lamp and bench selection tray",
+      "Multi-cell item placement preview and occupied/water/outside rejection",
+      "Drag existing decorations, confirm, cancel, rotate in two facings, and store",
+      "Stock only spent on confirmed additions; moves preserve stock; storage returns stock"
+    ],
+    "limits": "A redraw of the visible opening composition. Art, island coordinates, trial footprints and stock quantities are not official asset/client data. Landmark objects remain fixed; no real account currency, production, construction timer, camera pan/zoom or later video scenes are claimed."
+  },
+  "towerVisualReference": {
+    "source": "https://www.youtube.com/shorts/5XDWJWAAtMA",
+    "scene": "Visible raid gameplay in the commentary clip: dark circular patterned arena, giant armored chained boss, red danger zones, left six-person party, upper boss HP and green damage count, lower joystick and action buttons",
+    "implemented": [
+      "Layered 2D metal boss silhouette and chains, industrial walls and patterned dark floor",
+      "Left party health bars, true trial boss HP and actual accumulated damage",
+      "GingerBrave player retained, five AI companions using existing sample character artwork",
+      "Virtual joystick plus WASD and click movement",
+      "Hold basic attack, skill cooldown and direction-aware dodge",
+      "Red cone/circle telegraph then one impact; range checks, active-dodge protection and player health"
+    ],
+    "limits": "Not official 3D assets or the exact map/boss/party in the video. No boss name inferred. Player skill, damage, cooldown, movement speed, telegraph shapes/timing and invulnerability are simplified trial values. No real network multiplayer, rewards or account progression."
+  },
+  "smashVisualReference": {
+    "source": "https://www.youtube.com/shorts/N6QnvmnwDUQ",
+    "officialModeOverview": "https://game.devsisters.com/ko/ovensmash/",
+    "scene": "Visible gameplay around the middle of the user Short: orange tiled ground, lime-green bushes, cyan stone blocks, pink speaker-like boxes, small pool, black/gold cookie silhouette, P items, ammo slots and a pale aiming wedge",
+    "implemented": [
+      "Hand-drawn map and black/gold player, colored AI-cookie silhouettes",
+      "Move with joystick/WASD, drag aim and release to fire, tap to auto-aim",
+      "Solid wall/pool movement collision and nearest-hit projectile collision",
+      "Stone blocks stop shots; pool permits shots; breakable pink crates drop P",
+      "Pick up P at close range; record pickup count without assuming a power coefficient",
+      "No capture zone or occupancy score; no AI respawns"
+    ],
+    "trialValues": [
+      "One player and 3 AI opponents",
+      "Player health 100, AI health 72, crate health 54",
+      "Shot damage 18/8, 3 ammo and 0.78s reload"
+    ],
+    "limits": "Not official 3D/map/cookie data, exact mode or original numeric balance. Cookie names are not inferred from costumes. P buff coefficients and the visible spell-card effects are not confirmed and are omitted. Bushes use visual overlap only, without claiming an exact stealth or target-visibility system. No real multiplayer, shrinking-zone or full match progression."
+  },
+  "crumbleVisualReferences": {
+    "sources": [
+      "https://www.youtube.com/shorts/t63kl7VJ3dM",
+      "https://www.youtube.com/shorts/bIQ9V6cJn_s"
+    ],
+    "officialSources": [
+      "https://www.devsisters.com/stories/news/CC-global-launch",
+      "https://cs-cookieruncrumble.devsisters.com/hc/ko/articles/60508500007449",
+      "https://cs-cookieruncrumble.devsisters.com/hc/ko/articles/60505994561305"
+    ],
+    "scenes": [
+      "Purple forest with mushrooms and a tree-like enemy, labeled 37-20 reference",
+      "Blue-gray ruined street with cyan crystals and a white-haired dark silhouette, labeled 43-30 reference"
+    ],
+    "implemented": [
+      "Portrait arena, boss HP, automatic multi-cookie attacks and actual sample damage numbers",
+      "12-slot roster and two sample presets; changes restart combat without resetting the external timer",
+      "Lower 12 equipment-icon layout and central oven silhouette",
+      "Sword/bow/staff sample equipment comparisons and reversible equipping for the matching unit roles",
+      "Automatic summon reservation toggle repeats a cleared trial encounter"
+    ],
+    "limits": "Representative redrawn cookie/monster silhouettes, not the exact named decks, 3D sprites, stage map data, levels or individual skills in either video. Both scenes are references, not a claim of clearing the original 37-20/43-30. Three weapon types are equippable samples; nine other slots and the central oven are visual-only. The sample +6 role damage is not an official gear coefficient. Plate outcomes are explained but not simulated; real currencies, costs, summoning and gacha are omitted."
+  }
+}
