@@ -1,0 +1,25 @@
+{
+  "note": "Official publicly available promotional artwork used in a private, unofficial marketing concept prototype. Game logic and scene drawings are independently implemented; gameplay is simplified and not official. CookieRun and all original character art belong to Devsisters.",
+  "characterArt": "https://www.cookierun-kingdom.com/ko/",
+  "runner": "https://game.devsisters.com/ko/cookierun/",
+  "puzzle": "https://game.devsisters.com/ko/witchscastle/",
+  "kingdom": "https://www.cookierun-kingdom.com/ko/",
+  "action": "https://game.devsisters.com/ko/cookieruntoa/",
+  "catalogChecked": "2026-10-30",
+  "catalog": "https://www.devsisters.com/games",
+  "classic": "https://studiokingdom.co.kr/cookie-run/",
+  "match3": "https://game.devsisters.com/ko/cookierunpuzzle/",
+  "arena": "https://game.devsisters.com/ko/ovensmash/",
+  "idle": "https://cookieruncrumble.com/ko",
+  "cards": "https://www.cookierunbraverse.com/",
+  "cardRules": "https://www.cookierunbraverse.com/docs/PLAY%20GUIDE_EN_WEB.pdf",
+  "vrAdventure": "https://www.meta.com/ko-kr/experiences/cookierun-the-darkest-night-chapter1/5240965299324322/",
+  "newPromotionalImages": {
+    "classic-reference.webp": "https://www.devsisters.com/image/games/games-cookierun-ko.webp",
+    "match-reference.webp": "https://www.devsisters.com/image/games/games-live-game-3.webp",
+    "smash-reference.webp": "https://www.devsisters.com/image/games/games-ovensmash.webp",
+    "crumble-reference.webp": "https://www.devsisters.com/image/games/games-crumble.ko.webp",
+    "cards-reference.webp": "https://www.devsisters.com/image/games/games-cookierun-braverse.webp",
+    "dark-reference.webp": "https://www.devsisters.com/image/games/games-darkestnight.webp"
+  }
+}
